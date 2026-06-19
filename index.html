@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Web de Control de Mantenimiento de Equipos - Hospital Corea</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">Hospital Corea</div>
+            <a href="#formulario" class="btn-nav">Registrar equipo</a>
+        </nav>
+
+        <section class="hero-content">
+            <div class="hero-text">
+                <h1>Sistema Web de Control de Mantenimiento de Equipos</h1>
+                <p>
+                    Plataforma orientada al registro, gestión y monitoreo del mantenimiento
+                    preventivo y correctivo de equipos médicos del Hospital Corea.
+                </p>
+                <a href="#formulario" class="btn-primary">Iniciar registro</a>
+            </div>
+
+            <div class="hero-card">
+                <h3>Caso de uso validador</h3>
+                <p>CU-01: Registrar equipo médico</p>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="section">
+            <h2>Objetivo de la Landing Page</h2>
+            <p>
+                Esta Landing Page representa la interfaz inicial del sistema web propuesto,
+                permitiendo simular la captura de datos correspondientes al registro de un
+                nuevo equipo médico dentro del sistema.
+            </p>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <h3>Registro de equipos</h3>
+                <p>Permite capturar información básica de los equipos médicos.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Control de mantenimiento</h3>
+                <p>Apoya el seguimiento de mantenimientos preventivos y correctivos.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Alertas y seguimiento</h3>
+                <p>Permite controlar la frecuencia de mantenimiento de cada equipo.</p>
+            </div>
+        </section>
+
+        <section class="form-section" id="formulario">
+            <div class="form-container">
+                <h2>Formulario de Registro de Equipo Médico</h2>
+                <p>
+                    Los campos del formulario se encuentran alineados con los atributos
+                    definidos para el registro de equipos en el sistema.
+                </p>
+
+                <form id="equipoForm">
+                    <label for="codigo">Código del equipo</label>
+                    <input type="text" id="codigo" name="codigo" placeholder="Ej: EQ-001" required>
+
+                    <label for="nombre">Nombre del equipo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Monitor multiparamétrico" required>
+
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" name="descripcion" placeholder="Descripción general del equipo" required></textarea>
+
+                    <label for="ubicacion">Ubicación</label>
+                    <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: Emergencias" required>
+
+                    <label for="fecha_adquisicion">Fecha de adquisición</label>
+                    <input type="date" id="fecha_adquisicion" name="fecha_adquisicion" required>
+
+                    <label for="estado">Estado</label>
+                    <select id="estado" name="estado" required>
+                        <option value="">Seleccione un estado</option>
+                        <option value="Operativo">Operativo</option>
+                        <option value="En mantenimiento">En mantenimiento</option>
+                        <option value="Fuera de servicio">Fuera de servicio</option>
+                    </select>
+
+                    <label for="frecuencia_mantenimiento">Frecuencia de mantenimiento</label>
+                    <select id="frecuencia_mantenimiento" name="frecuencia_mantenimiento" required>
+                        <option value="">Seleccione la frecuencia</option>
+                        <option value="Mensual">Mensual</option>
+                        <option value="Trimestral">Trimestral</option>
+                        <option value="Semestral">Semestral</option>
+                        <option value="Anual">Anual</option>
+                    </select>
+
+                    <button type="submit">Registrar equipo</button>
+                </form>
+
+                <div id="mensaje" class="mensaje"></div>
+            </div>
+        </section>
+
+        <section class="mapping">
+            <h2>Mapeo del formulario con el sistema</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Campo en Landing Page</th>
+                        <th>Atributo del sistema</th>
+                        <th>Tipo de dato simulado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>codigo</td>
+                        <td>codigo</td>
+                        <td>Texto</td>
+                    </tr>
+                    <tr>
+                        <td>nombre</td>
+                        <td>nombre</td>
+                        <td>Texto</td>
+                    </tr>
+                    <tr>
+                        <td>descripcion</td>
+                        <td>descripcion</td>
+                        <td>Texto largo</td>
+                    </tr>
+                    <tr>
+                        <td>ubicacion</td>
+                        <td>ubicacion</td>
+                        <td>Texto</td>
+                    </tr>
+                    <tr>
+                        <td>fecha_adquisicion</td>
+                        <td>fecha_adquisicion</td>
+                        <td>Fecha</td>
+                    </tr>
+                    <tr>
+                        <td>estado</td>
+                        <td>estado</td>
+                        <td>Catálogo</td>
+                    </tr>
+                    <tr>
+                        <td>frecuencia_mantenimiento</td>
+                        <td>frecuencia_mantenimiento</td>
+                        <td>Catálogo</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sistema Web de Control de Mantenimiento de Equipos - Hospital Corea</p>
+        <p>Landing Page publicada como evidencia técnica del proyecto.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
